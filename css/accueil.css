@@ -1,0 +1,30 @@
+body {
+  background-image: url("./stocks/background.jpg");
+  font-family: "Arial";
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0px;
+}
+
+#accueil {
+  color: white;
+  background: linear-gradient(0.25turn, rgba(15, 15, 15, 1) ,rgba(15, 15, 15, 0.5));
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+}
+
+#centre {
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+h1 {
+  font-size: 30px;
+}

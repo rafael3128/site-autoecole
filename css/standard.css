@@ -1,0 +1,50 @@
+body {
+  background-image: url("./stocks/background.jpg");
+  background-size: cover;
+  font-family: "Arial";
+  color:white;
+  margin: 0px;
+}
+
+#container {
+  background: linear-gradient(0.25turn, rgba(15, 15, 15, 1) ,rgba(15, 15, 15, 0.5));
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  border: 2px solid #6495ED;
+  border-radius: 2px;
+  padding: 5px;
+}
+
+#center {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+input[type=text] {
+  color: black;
+  border: 1px solid black;
+  border-radius: 2px;
+}
+
+input[type=submit] {
+  position: absolute;
+  background-color: #6495ED;
+  border: none;
+  color: white;
+  padding: 7px 14px;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}

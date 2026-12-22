@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+config/local.php
+config/database.local.php
+
+# Dépendances et fichiers générés
+/vendor/
+/node_modules/
+*.log
+
+# Éditeurs
+.idea/
+.vscode/
