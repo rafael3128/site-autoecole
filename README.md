@@ -2,8 +2,6 @@
 
 Petit site web en HTML, CSS et PHP pour gérer les élèves, les thèmes de conduite et les séances.
 
-Projet réalisé en équipe avec trois autres collègues.
-
 ## Fonctionnalités
 
 - Ajouter et consulter des élèves.
